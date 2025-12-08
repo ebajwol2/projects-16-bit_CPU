@@ -1,0 +1,25 @@
+# Build artifacts
+*.vvp
+*.vcd
+*.vvp.lxt
+
+# Waveform files
+*.gtkw
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
